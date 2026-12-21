@@ -1,0 +1,32 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Mifjpn Bow & Arrow PBR (26.3)",
+    "description": "128x 3D-Relief PBR Recurve Bow, Tension-Tremor String & Forged Broadhead Arrows exclusively for Bedrock Edition 26.3",
+    "uuid": "1aa9942c-3f7b-5836-ac72-5620b0d32e80",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      3
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "5701c7b6-ad6f-5046-ac64-8461f1d275cf",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "capabilities": [
+    "pbr"
+  ]
+}
