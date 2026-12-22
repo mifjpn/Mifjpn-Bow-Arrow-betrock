@@ -8,8 +8,6 @@
 
 Procedural **128x128 3D-Relief PBR Recurve Bow & Forged Broadhead Arrow Overlay (`Mifjpn-Bow-Arrow-Bedrock.mcpack`)** built exclusively for **Minecraft Bedrock Edition 26.3** (`min_engine_version: 1.26.3`, RenderDragon / Vibrant Visuals).
 
-外部画像を使用せず、引き絞り張力に応じたリム曲率変位・弦の微振動揺らぎ（ストリング・トレマー）・立体曲率法線（`_normal`）・鍛造金属／発光マップ（`_mer`）・統合版標準アイコン（`pack_icon.png`）を `NumPy` + `Pillow` から自動合成する、統合版 **Minecraft Bedrock Edition 26.3 専用**の弓＆矢 PBR オーバーレイパック（MITライセンス）です。
-
 ---
 
 ## Key Features / 技術仕様
@@ -31,9 +29,6 @@ Procedural **128x128 3D-Relief PBR Recurve Bow & Forged Broadhead Arrow Overlay 
 | :--- | :--- |
 | **`Mifjpn-Bow-Arrow-Bedrock.mcpack`** | Compiled Bedrock 26.3 128x 3D-relief bow & arrow PBR overlay |
 | `Mifjpn-Bow-Arrow-Bedrock/` | Unpacked textures, `.texture_set.json`, entity projectile PBR & `pack_icon.png` |
-| `bow_solver.py` | Noise perturbation, segment SDF & DirectX (`-Y`) normal/MER serializer |
-| `bow_assets.py` | Parametric recurve bow flex, tension-tremor string, forged arrow item/entity & `pack_icon.png` generator |
-| `build_bow_arrow_bedrock.py` | Bedrock 26.3 (`[1, 26, 3]`) manifest & `.mcpack` packager |
 
 ---
 
